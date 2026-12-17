@@ -9,38 +9,16 @@
 @import "./questionnaire-choice.css";
 @import "./switch.css";
 @import "./table.css";
-@import "./tiptap.css";
 
 @theme {
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
-  --color-text-primary: #1a1e23;
-  --color-divider: #c4c7c5;
-  --color-primary: rgb(25, 118, 210);
-  --color-primary-dark: #1565c0;
-  --color-secondary: rgb(156, 39, 176);
-  --color-error: rgb(211, 47, 47);
-  --color-error-dark: #c62828;
-  --color-info: rgb(2, 136, 209);
-  --color-info-dark: #01579b;
-  --color-warning: rgb(237, 108, 2);
-  --color-warning-dark: #e65100;
-  --color-success: rgb(46, 125, 50);
-  --color-success-dark: #1b5e20;
-  --color-blue-500: #2b7fff;
-  --color-neutral-150: #ededed;
-  --color-sei: #0494c7;
-  --color-muted: lab(96.52% -.0000298023 .0000119209);
-  --color-muted-foreground: lab(48.496% 0 0);
-  --border-md-darker: #dbdde1;
-  --shadow:
-    0px 2px 1px -1px rgba(0, 0, 0, 0.2),
-    0px 1px 1px 0px rgba(0, 0, 0, 0.14),
-    0px 1px 3px 0px var(--color-divider);
-  --shadow-2xs: 0 1px var(--color-divider);
-
+  --font-sans: NotoSans, Arial, "Arial Unicode MS", sans-serif;
   --animate-loading: 1.4s ease-in-out 0s infinite normal none running loading;
   --animate-form-in: form-in 0.3s ease;
+  --background-image-marca-tmi-h: url('/Marca_TMI_H-t.png');
+  --aspect-marca-tmi-h: 369 / 154;
+  --background-image-marca-tmi-v: url('/Marca_TMI_V.png');
+  --aspect-marca-tmi-v: 119 / 114;
+  --background-image-tmi-logo: url('/tmi-logo.png');
 }
 
 @keyframes loading {
@@ -87,36 +65,8 @@
     background: transparent;
   }
 
-  html,
-  body,
-  #root {
-    height: 100%;
-    background-color: #fff;
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    color: var(--color-text-primary);
-  }
-
-  main {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    background-color: var(--color-neutral-150);
-    gap: calc(var(--spacing) * 4);
-    max-width: 100vw;
-    min-height: 100%;
-    height: fit-content;
-  }
-
   button {
     cursor: pointer;
-  }
-
-  /* sm 40rem (640px) */
-  @media (width >=40rem) {
-    main {
-      padding: calc(var(--spacing) * 6);
-    }
   }
 }
 
