@@ -1,6 +1,7 @@
 start:
 	clear
 	go run ./cmd/api
+	
 migrate:
 	go run ./cmd/migrate
 

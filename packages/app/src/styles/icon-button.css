@@ -1,0 +1,85 @@
+@layer components {
+  .icon-button {
+    flex-shrink: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: var(--spacing);
+    border: 0;
+    width: 36px;
+    height: 36px;
+    font-size: 24px;
+    overflow: hidden;
+    transition: .15s;
+    color: rgba(0, 0, 0, 0.54);
+    background-color: transparent;
+  }
+
+  .icon-button:hover,
+  .icon-button[aria-pressed="true"] {
+    background-color: rgba(0, 0, 0, .04);
+  }
+
+  .icon-button:disabled {
+    color: rgba(0, 0, 0, 0.26);
+    background-color: transparent;
+    pointer-events: none;
+    cursor: default;
+  }
+
+  .icon-button[color="primary"] {
+    color: #1976d2;
+  }
+
+  .icon-button[color="primary"]:hover,
+  .icon-button[color="primary"][aria-pressed="true"] {
+    background-color: rgba(25 118 210 / 0.04);
+  }
+
+  .icon-button[color="secondary"] {
+    color: #9c27b0;
+  }
+
+  .icon-button[color="secondary"]:hover,
+  .icon-button[color="secondary"][aria-pressed="true"] {
+    background-color: rgba(156 39 176 / 0.04);
+  }
+
+  .icon-button[color="error"] {
+    color: #d32f2f;
+  }
+
+  .icon-button[color="error"]:hover,
+  .icon-button[color="error"][aria-pressed="true"] {
+    background-color: rgba(211 47 47 / 0.04);
+  }
+
+  .icon-button[color="info"] {
+    color: #0288d1;
+  }
+
+  .icon-button[color="info"]:hover,
+  .icon-button[color="info"][aria-pressed="true"] {
+    background-color: rgba(2 136 209 / 0.04);
+  }
+
+  .icon-button[color="success"] {
+    color: #2e7d32;
+  }
+
+  .icon-button[color="success"]:hover,
+  .icon-button[color="success"][aria-pressed="true"] {
+    background-color: rgba(46 125 50 / 0.04);
+  }
+
+  .icon-button[color="warning"] {
+    color: #ed6c02;
+  }
+
+  .icon-button[color="warning"]:hover,
+  .icon-button[color="warning"][aria-pressed="true"] {
+    background-color: rgba(237 108 2 / 0.04);
+  }
+}

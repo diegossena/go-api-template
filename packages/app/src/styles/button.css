@@ -1,0 +1,231 @@
+@layer components {
+  .button {
+    display: flex;
+    justify-content: center;
+    gap: calc(var(--spacing) * 1);
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    border-radius: var(--radius-lg);
+    font-size: var(--text-xs);
+    font-weight: 500;
+    transition: .15s;
+    font-size: var(--text-sm);
+    min-height: calc(var(--spacing) * 9);
+    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+    border: 1px solid transparent;
+    background-color: transparent;
+  }
+
+
+  /* .button[color="primary"] */
+
+  /* .button, */
+  .button[color="primary"],
+  .button[data-variant="text"],
+  .button[data-variant="text"][color="primary"],
+  .button[data-variant="outlined"],
+  .button[data-variant="outlined"][color="primary"] {
+    color: var(--color-primary);
+  }
+
+  
+  .button[data-variant="contained"] {
+    color: #fff;
+  }
+  .button[data-variant="contained"],
+  .button[data-variant="contained"][color="primary"] {
+    background-color: var(--color-primary);
+  }
+
+  .button[data-variant="contained"]:hover,
+  .button[data-variant="contained"][color="primary"]:hover {
+    background-color: var(--color-primary-dark);
+  }
+
+  .button[data-variant="outlined"],
+  .button[data-variant="outlined"][color="primary"] {
+    border-color: var(--color-primary);
+  }
+
+  .button:hover,
+  .button[data-variant="text"]:hover,
+  .button[data-variant="text"][color="primary"]:hover,
+  .button[data-variant="outlined"]:hover,
+  .button[data-variant="outlined"][color="primary"]:hover {
+    background-color: color-mix(in srgb, var(--color-primary) 4%, transparent);
+  }
+
+  /* .button[color="secondary"] */
+
+  .button[color="secondary"]:not([data-variant]),
+  .button[data-variant="text"][color="secondary"],
+  .button[data-variant="outlined"][color="secondary"] {
+    color: var(--color-secondary);
+  }
+
+  .button[data-variant="contained"][color="secondary"] {
+    background-color: var(--color-secondary);
+  }
+
+  .button[data-variant="contained"][color="secondary"]:hover {
+    background-color: var(--color-secondary-dark);
+  }
+
+  .button[data-variant="outlined"][color="secondary"] {
+    border-color: var(--color-secondary);
+  }
+
+  .button[color="secondary"]:hover,
+  .button[data-variant="text"][color="secondary"]:hover,
+  .button[data-variant="outlined"][color="secondary"]:hover {
+    background-color: color-mix(in srgb, var(--color-secondary) 4%, transparent);
+  }
+
+  /* .button[color="error"] */
+
+  .button[color="error"]:not([data-variant]),
+  .button[data-variant="text"][color="error"],
+  .button[data-variant="outlined"][color="error"] {
+    color: var(--color-error);
+  }
+
+  .button[data-variant="contained"][color="error"] {
+    background-color: var(--color-error);
+  }
+
+  .button[data-variant="contained"][color="error"]:hover {
+    background-color: var(--color-error-dark);
+  }
+
+  .button[data-variant="outlined"][color="error"] {
+    border-color: var(--color-error);
+  }
+
+  .button[color="error"]:hover,
+  .button[data-variant="text"][color="error"]:hover,
+  .button[data-variant="outlined"][color="error"]:hover {
+    background-color: color-mix(in srgb, var(--color-error) 4%, transparent);
+  }
+
+  /* .button[color="info"] */
+
+  .button[color="info"]:not([data-variant]),
+  .button[data-variant="text"][color="info"],
+  .button[data-variant="outlined"][color="info"] {
+    color: var(--color-info);
+  }
+
+  .button[data-variant="contained"][color="info"] {
+    background-color: var(--color-info);
+  }
+
+  .button[data-variant="contained"][color="info"]:hover {
+    background-color: var(--color-info-dark);
+  }
+
+  .button[data-variant="outlined"][color="info"] {
+    border-color: var(--color-info);
+  }
+
+  .button[color="info"]:hover,
+  .button[data-variant="text"][color="info"]:hover,
+  .button[data-variant="outlined"][color="info"]:hover {
+    background-color: color-mix(in srgb, var(--color-info) 4%, transparent);
+  }
+
+  /* .button[color="success"] */
+
+  .button[color="success"]:not([data-variant]),
+  .button[data-variant="text"][color="success"],
+  .button[data-variant="outlined"][color="success"] {
+    color: var(--color-success);
+  }
+
+  .button[data-variant="contained"][color="success"] {
+    background-color: var(--color-success);
+  }
+
+  .button[data-variant="contained"][color="success"]:hover {
+    background-color: var(--color-success-dark);
+  }
+
+  .button[data-variant="outlined"][color="success"] {
+    border-color: var(--color-success);
+  }
+
+  .button[color="success"]:hover,
+  .button[data-variant="text"][color="success"]:hover,
+  .button[data-variant="outlined"][color="success"]:hover {
+    background-color: color-mix(in srgb, var(--color-success) 4%, transparent);
+  }
+
+  /* .button[color="warning"] */
+
+  .button[color="warning"]:not([data-variant]),
+  .button[data-variant="text"][color="warning"],
+  .button[data-variant="outlined"][color="warning"] {
+    color: var(--color-warning);
+  }
+
+  .button[data-variant="contained"][color="warning"] {
+    background-color: var(--color-warning);
+  }
+
+  .button[data-variant="contained"][color="warning"]:hover {
+    background-color: var(--color-warning-dark);
+  }
+
+  .button[data-variant="outlined"][color="warning"] {
+    border-color: var(--color-warning);
+  }
+
+  .button[color="warning"]:hover,
+  .button[data-variant="text"][color="warning"]:hover,
+  .button[data-variant="outlined"][color="warning"]:hover {
+    background-color: color-mix(in srgb, var(--color-warning) 4%, transparent);
+  }
+
+  /* .button[color="sei"] */
+
+  .button[color="sei"]:not([data-variant]),
+  .button[data-variant="text"][color="sei"],
+  .button[data-variant="outlined"][color="sei"] {
+    color: var(--color-sei);
+  }
+
+  .button[data-variant="contained"][color="sei"] {
+    background-color: var(--color-sei);
+  }
+
+  .button[data-variant="contained"][color="sei"]:hover {
+    background-color: var(--color-primary);
+  }
+
+  .button[data-variant="outlined"][color="sei"] {
+    border-color: var(--color-sei);
+  }
+
+  .button[color="sei"]:hover,
+  .button[data-variant="text"][color="sei"]:hover,
+  .button[data-variant="outlined"][color="sei"]:hover {
+    background-color: color-mix(in srgb, var(--color-sei) 4%, transparent);
+  }
+
+  /* .button:disabled */
+
+  .button:disabled,
+  .button[data-variant="text"]:disabled {
+    color: rgba(0, 0, 0, 0.26);
+    pointer-events: none;
+    cursor: default;
+  }
+
+  .button[data-variant="contained"]:disabled {
+    background-color: rgba(0, 0, 0, 0.12);
+  }
+
+  .button[data-variant="outlined"]:disabled {
+    border: 1px solid rgba(0, 0, 0, 0.12);
+  }
+}

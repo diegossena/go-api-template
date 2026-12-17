@@ -1,0 +1,7 @@
+{
+  "name": "tmi",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ]
+}

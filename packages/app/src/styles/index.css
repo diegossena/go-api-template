@@ -1,0 +1,203 @@
+@import "tailwindcss";
+@import "./alert.css";
+@import "./badge.css";
+@import "./button.css";
+@import "./card.css";
+@import "./icon-button.css";
+@import "./item.css";
+@import "./modal.css";
+@import "./questionnaire-choice.css";
+@import "./switch.css";
+@import "./table.css";
+@import "./tiptap.css";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-text-primary: #1a1e23;
+  --color-divider: #c4c7c5;
+  --color-primary: rgb(25, 118, 210);
+  --color-primary-dark: #1565c0;
+  --color-secondary: rgb(156, 39, 176);
+  --color-error: rgb(211, 47, 47);
+  --color-error-dark: #c62828;
+  --color-info: rgb(2, 136, 209);
+  --color-info-dark: #01579b;
+  --color-warning: rgb(237, 108, 2);
+  --color-warning-dark: #e65100;
+  --color-success: rgb(46, 125, 50);
+  --color-success-dark: #1b5e20;
+  --color-blue-500: #2b7fff;
+  --color-neutral-150: #ededed;
+  --color-sei: #0494c7;
+  --color-muted: lab(96.52% -.0000298023 .0000119209);
+  --color-muted-foreground: lab(48.496% 0 0);
+  --border-md-darker: #dbdde1;
+  --shadow:
+    0px 2px 1px -1px rgba(0, 0, 0, 0.2),
+    0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 3px 0px var(--color-divider);
+  --shadow-2xs: 0 1px var(--color-divider);
+
+  --animate-loading: 1.4s ease-in-out 0s infinite normal none running loading;
+  --animate-form-in: form-in 0.3s ease;
+}
+
+@keyframes loading {
+  0% {
+    stroke-dasharray: 1px, 200px;
+    stroke-dashoffset: 0;
+  }
+
+  50% {
+    stroke-dasharray: 100px, 200px;
+    stroke-dashoffset: -15px;
+  }
+
+  100% {
+    stroke-dasharray: 1px, 200px;
+    stroke-dashoffset: -126px;
+  }
+}
+
+@keyframes form-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(7, 16, 31, 0.5);
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #fff;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: var(--color-text-primary);
+  }
+
+  main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-color: var(--color-neutral-150);
+    gap: calc(var(--spacing) * 4);
+    max-width: 100vw;
+    min-height: 100%;
+    height: fit-content;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  /* sm 40rem (640px) */
+  @media (width >=40rem) {
+    main {
+      padding: calc(var(--spacing) * 6);
+    }
+  }
+}
+
+@layer components {
+  .label {
+    cursor: default;
+    white-space: nowrap;
+    color: var(--color-text-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: inherit;
+    user-select: none;
+  }
+
+  .td-button {
+    border: none;
+    border-radius: 4px;
+    background-color: transparent;
+    transition: 0.15s;
+    padding: calc(var(--spacing) * 1) calc(var(--spacing) * 3);
+    height: calc(var(--spacing) * 9);
+    white-space: nowrap;
+    margin-left: calc(var(--spacing) * -2);
+  }
+
+  .td-button:hover {
+    background-color: color-mix(in oklab, #e5e5e5 30%, transparent);
+  }
+
+  .anchor {
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+
+  .anchor:hover {
+    text-decoration: underline;
+  }
+
+  .text-field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 1rem;
+  }
+
+  .text-field:focus-within .label {
+    color: var(--color-primary);
+  }
+
+  .input {
+    font-size: inherit;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color .15s;
+    font-family: var(--font-sans);
+    color: #000;
+    min-height: calc(var(--spacing) * 9);
+    padding: calc(var(--spacing) * 2);
+  }
+
+  .input:hover {
+    border-color: rgba(0, 0, 0, 0.25);
+  }
+
+  .input:focus {
+    border-color: var(--color-primary);
+  }
+
+  textarea.input {
+    resize: none;
+  }
+}
+
+@layer utilities {
+  .w-main {
+    width: calc(100vw - var(--spacing) * 6 * 2);
+  }
+
+  .border {
+    border-color: var(--color-divider);
+  }
+}

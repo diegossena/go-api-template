@@ -1,0 +1,84 @@
+@layer components {
+  .table-container {
+    flex-shrink: 0;
+    overflow: auto;
+    font-size: var(--text-sm);
+    margin-bottom: calc(var(--spacing) * 5);
+  }
+
+  .table-container>table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .table-container th,
+  .table-container td {
+    padding: calc(var(--spacing) * 2);
+    border-bottom: 1px solid var(--color-divider);
+  }
+
+  .table-container th {
+    font-weight: var(--font-weight-medium);
+    ;
+  }
+
+  .table-container th:first-child,
+  .table-container td:first-child {
+    padding-left: calc(var(--spacing) * 6);
+  }
+
+  .table-container th:last-child,
+  .table-container td:last-child {
+    padding-right: calc(var(--spacing) * 6);
+  }
+
+  .table-container tr[color="primary"] {
+    color: var(--color-primary-dark);
+    background-color: rgba(var(--color-primary-channel), .04);
+  }
+
+  .table-container tr[color="secondary"] {
+    color: var(--secondary-dark);
+    background-color: color-mix(in srgb, var(--color-secondary) 4%, transparent);
+  }
+
+  .table-container tr[color="error"] {
+    color: var(--color-error-dark);
+    background-color: color-mix(in srgb, var(--color-error) 4%, transparent);
+  }
+
+  .table-container tr[color="info"] {
+    color: var(--color-info-dark);
+    background-color: rgba(var(--info-main-channel), .04);
+  }
+
+  .table-container tr[color="success"] {
+    color: var(--color-success-dark);
+    background-color: rgba(var(--success-main-channel), .04);
+  }
+
+  .table-container tr[color="warning"] {
+    color: var(--color-warning-dark);
+    background-color: rgba(var(--warning-main-channel), .04);
+  }
+
+  .td-input {
+    border: 1px solid transparent;
+    text-align: right;
+    padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2);
+    margin-right: calc(var(--spacing) * -6);
+    height: calc(var(--spacing) * 9);
+    transition: 0.15s;
+    outline: none;
+    border-radius: 4px;
+  }
+
+  .td-input:hover {
+    background-color: color-mix(in oklab, #e5e5e5 30%, transparent);
+  }
+
+  .td-input:focus {
+    background-color: transparent;
+    border-color: #a1a1a1;
+  }
+}

@@ -1,0 +1,59 @@
+@layer components {
+  .switch {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    width: 58px;
+    height: 38px;
+    overflow: hidden;
+    padding: 12px;
+    box-sizing: border-box;
+    vertical-align: middle;
+  }
+
+  .switch-base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    border-radius: 50%;
+    box-shadow:
+      0px 2px 1px -1px rgba(0, 0, 0, 0.2),
+      0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+      0px 1px 3px 0px rgba(0, 0, 0, 0.12);
+    background-color: #fff;
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    transition: .15s;
+    margin-left: 0px;
+  }
+
+  .switch-track {
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+    opacity: 0.38;
+    border-radius: 7px;
+  }
+
+  .switch:has(input:checked)>.switch-base {
+    margin-left: 18px;
+    background-color: #1976d2;
+  }
+
+  .switch:has(input:checked)>.switch-track {
+    background-color: #1976d2;
+    opacity: .5;
+  }
+
+
+  .switch:has(input:disabled)>.switch-track {
+    opacity: .12;
+  }
+
+  .switch:has(input:disabled:checked)>.switch-base {
+    background-color: rgb(167, 202, 237);
+  }
+}
